@@ -254,12 +254,30 @@ Esto permite discutir la idea antes de invertir mucho tiempo en implementarla.
 
 ## 9. Licencia y reconocimiento
 
-Este proyecto está licenciado tal y como se indica en:
 
-- `LICENSE` → para el código, scripts y configuración.
-- `LICENSE-content` → para el contenido del libro (texto, figuras, ejercicios).
+Este proyecto utiliza un esquema de doble licencia:
 
-Al enviar una contribución, aceptas que tu aportación se incorpore al proyecto bajo esas mismas licencias.
+- **Código, scripts y configuración** (por ejemplo, workflows de CI, scripts de compilación, ficheros de configuración):
+  - Licencia **MIT** (ver archivo `LICENSE`).
+- **Contenido del libro** (texto de capítulos, ejercicios, ejemplos, figuras, etc. bajo `latex/` y carpetas relacionadas):
+  - Licencia **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**  
+    (ver archivo `LICENSE-content`).
+
+Al enviar una contribución al repositorio, aceptas que:
+
+1. Tus cambios se incorporen al proyecto bajo estas mismas licencias:
+   - Código → MIT.
+   - Contenido docente → CC BY-SA 4.0.
+2. Tienes los derechos necesarios sobre el contenido que aportas (es original tuyo o reutilizado de acuerdo con su licencia).
+3. No incluyes material de terceros con restricciones incompatibles con MIT o CC BY-SA 4.0.
+
+Si tu contribución incluye contenido procedente de otras fuentes con licencia compatible, por favor:
+
+- Indícalo claramente en el Pull Request (incluyendo la referencia y la licencia original).
+- Asegúrate de que la atribución requerida por la licencia original queda reflejada en el texto o en la bibliografía correspondiente.
+
+El reconocimiento a las personas contribuidoras (agradecimientos, menciones, etc.) se gestionará según lo descrito en este documento y en el README del proyecto.
+
 
 ### Reconocimiento
 
