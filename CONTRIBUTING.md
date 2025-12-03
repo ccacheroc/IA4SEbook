@@ -60,7 +60,7 @@ Para cambios algo más grandes, usa el flujo típico:
 2. Clona tu fork en local:
 
    ```bash
-   git clone https://github.com/TU-USUARIO/IA4SEbook.git
+   git clone https://github.com/ccacheroc/IA4SEbook.git
    cd IA4SEbook
    ```
 
