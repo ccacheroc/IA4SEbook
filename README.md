@@ -20,3 +20,15 @@ Desde la carpeta `latex/src/`:
 ```bash
 latexmk -pdf main.tex
 El PDF resultante (main.pdf) debe renombrarse a IA4SE.pdf y copiarse a assets/.
+
+## Cómo contribuir
+
+1. Haz un *fork* del repositorio.
+2. Crea una rama:
+   ```bash
+   git checkout -b fix/typo-cap2
+3. Edita los .tex en latex/src/ o añade figuras en latex/figures/.
+4. Asegúrate de que el libro compila.
+5. Envía un Pull Request hacia main.
+
+Pronto añadiremos más detalles en CONTRIBUTING.md.
