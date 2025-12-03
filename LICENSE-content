@@ -1,0 +1,81 @@
+IA4SEbook – LICENSE-content
+===========================
+
+The educational content of this repository (book chapters, explanatory text,
+exercises, figures, and other teaching materials located under `latex/` and
+related folders) is licensed under the:
+
+  Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+
+Official license text:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Human-readable summary:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+------------------------------------------------------------
+Scope of this license
+------------------------------------------------------------
+
+This license applies to:
+
+- All narrative and didactic text of the book.
+- Exercises, examples and solutions.
+- Diagrams, figures and illustrations included in the LaTeX sources,
+  except where explicitly indicated otherwise in the source files.
+
+This license does NOT apply to:
+
+- Build scripts, configuration files, CI workflows and other code-related
+  assets, which are licensed under the MIT License (see `LICENSE`).
+- Any third-party material that may be referenced or included and that
+  explicitly indicates a different license or copyright holder.
+
+------------------------------------------------------------
+What you are allowed to do
+------------------------------------------------------------
+
+Subject to the terms of CC BY-SA 4.0, you may:
+
+- Use the content for teaching, learning, research or self-study.
+- Copy and redistribute the material in any medium or format.
+- Adapt, remix, transform and build upon the content.
+- Use the material for commercial or non-commercial purposes.
+
+------------------------------------------------------------
+Conditions
+------------------------------------------------------------
+
+Attribution (BY):
+- You must give appropriate credit to the original author(s) and to the
+  project **IA4SEbook**.
+- A typical attribution could be:
+
+  "Este material se basa en IA4SEbook, publicado bajo licencia CC BY-SA 4.0.
+   Autora/original: Cristina Cachero y colaboradores del proyecto IA4SEbook."
+
+- You should keep references, acknowledgements and citation information
+  contained in the original material whenever sea razonable hacerlo.
+
+ShareAlike (SA):
+- Si adaptas, modificas o creas obras derivadas basadas en este contenido,
+  debes distribuir tus contribuciones bajo la misma licencia (CC BY-SA 4.0)
+  o una licencia compatible.
+
+No additional restrictions:
+- No puedes aplicar términos legales o medidas tecnológicas que restrinjan
+  legalmente a otras personas a hacer algo que la licencia permite.
+
+------------------------------------------------------------
+Sin garantías
+------------------------------------------------------------
+
+En la medida máxima permitida por la ley aplicable:
+
+- El contenido se proporciona "tal cual", sin garantías de ningún tipo.
+- Las personas autoras y colaboradoras no son responsables de daños derivados
+  del uso, mal uso o interpretación del contenido.
+
+Para detalles completos y precisos, consulta siempre el texto legal oficial
+de la licencia en:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
