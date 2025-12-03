@@ -33,3 +33,8 @@ El PDF resultante (main.pdf) debe renombrarse a IA4SE.pdf y copiarse a assets/.
 5. Envía un Pull Request hacia main.
 
 Pronto añadiremos más detalles en CONTRIBUTING.md.
+
+## Licencias
+- Código, scripts y configuración: licencia MIT (ver `LICENSE`).
+- Contenido del libro (texto, figuras, ejercicios): licencia CC BY-SA 4.0 (ver `LICENSE-content`).
+
