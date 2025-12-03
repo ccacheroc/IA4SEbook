@@ -13,8 +13,8 @@ nav_order: 1
 
 ## Cómo leer el libro
 
-- Versión PDF (maquetada en LaTeX): _enlace en cuanto subamos el PDF_.
-- Versión web: este mismo sitio, organizado por secciones.
+- 📄 [Descargar el libro en PDF](assets/IA4SE.pdf)
+- 🌐 Versión web: este mismo sitio, organizado por secciones.
 
 ## Cómo contribuir
 
