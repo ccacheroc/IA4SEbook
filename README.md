@@ -19,6 +19,7 @@ Desde la carpeta `latex/src/`:
 
 ```bash
 latexmk -pdf main.tex
+```
 El PDF resultante (main.pdf) debe renombrarse a IA4SE.pdf y copiarse a assets/.
 
 ## Cómo contribuir
