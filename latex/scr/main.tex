@@ -1,0 +1,137 @@
+\documentclass[12pt,a4paper,violet]{bbe}
+\usepackage{blindtext}
+\usepackage{listingsutf8}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{graphicx}   
+\usepackage{float}      % para el modificador [H], si lo necesitas en casos puntuales
+\usepackage{placeins}   % para \FloatBarrier
+
+\usepackage{tikz} % Para posicionar la imagen de manera precisa
+\usepackage[spanish, es-tabla]{babel} % es-tabla para "Tabla" en lugar de "Cuadro"
+\usepackage{hyphenat}
+\selectlanguage{spanish}
+
+
+\lstset{
+ inputencoding=utf8,
+    extendedchars=true,
+    literate={á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue}\bfseries,
+    commentstyle=\color{gray}\itshape,
+    stringstyle=\color{red},
+    frame=single,
+    breaklines=true,
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    captionpos=b,
+    tabsize=4
+}
+
+% === ENTORNO PARA OCULTAR BLOQUES MERMAID ===
+\usepackage{comment}
+
+% Define el entorno \begin{mermaid}...\end{mermaid} como un bloque que se ignora
+\excludecomment{mermaid}
+\excludecomment{plantuml}
+
+% Comando \silence para ocultar y mostrar texto
+\newcommand{\silence}[1]{%
+    % Cambia 1 a 0 para ocultar el contenido
+    \if 1
+        #1
+    \fi
+}
+
+% Comando \cris para añadir comentarios de revisión
+\newcommand{\cris}[1]{%
+    \textcolor{red}{\textbf{[CRIS: #1]}}
+}
+
+% ACRÓNIMOS
+\usepackage{acro}
+\input{acronyms} 
+%Texto:  \ac{api}, plural \acp{api}...
+
+
+
+\begin{document}
+
+\newgeometry{left=0cm, right=0cm, top=0cm, bottom=0cm}
+\begin{titlepage}
+    %\centering
+    %\vspace*{1cm}  % Espacio antes del título
+
+    % Imagen centrada
+    \begin{tikzpicture}[remember picture, overlay]
+        \node[anchor=north west, inner sep=0] at (current page.north west) {
+            \includegraphics[width=\paperwidth, height=\paperheight]{figures/portada.png}
+        };
+    \end{tikzpicture}
+
+    %\vspace{1cm}  % Espacio entre la imagen y el título
+
+    % Título
+    %{\LARGE \textbf{APIs en Python: De Cero a Maestro} \\[0.5cm]
+    %Construye tu API para una biblioteca digital y domina el diseño OO paso a paso}
+
+    %\vspace{1cm}
+
+    % Autor
+    %{\large Cristina Cachero}
+
+    %\vfill
+
+    % Fecha
+    %{\large Mayo, 2025}
+
+\end{titlepage}
+\restoregeometry
+
+\setcounter{tocdepth}{3}
+\tableofcontents
+% === ÍNDICE DE FIGURAS Y TABLAS ===
+\listoffigures
+\addcontentsline{toc}{section}{Índice de figuras}
+
+\listoftables
+\addcontentsline{toc}{section}{Índice de tablas}
+\printacronyms[name={Lista de acrónimos}]
+
+
+%\include{src/CE01-PromptContext}
+%\include{CE02-AgentesIA}
+%\include{src/CE03-SDD}
+%\include{src/03b-SDD-CasoEstudio}
+%\include{CE04-MarcosEspecificacion}
+%\include{CE05-ConfiguraciónIDE}
+%\include{CE06-DiagramsAsCode}
+%\include{CE07-IAAnalisis}
+%\include{CE08-HistoriasUsuario}
+%\include{CE09-PatronesArquitecturaSoftware}
+%\include{CE10-BDD-TDD}
+%\include{CE11-IABD}
+%\include{CE04_OtrasConsideraciones}
+%\include{CE05_evaluacion}
+%\include{caso_estudio_evaluacion}
+
+%\include{integrar-TDD-Mod7}
+%\include{miproy-APIVecinos}
+
+%\include{integrar-sesionPrivacidad}
+%\include{integrar-webinarFromTicketToDeployment}
+
+
+\bibliographystyle{plainnat}
+\label{sec:biblio}
+\bibliography{bib/biblio}
+
+\end{document}
+ 
+%\blinddocument
