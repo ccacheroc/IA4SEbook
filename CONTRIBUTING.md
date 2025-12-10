@@ -27,6 +27,12 @@ Puedes contribuir de muchas formas, por ejemplo:
   - Mejorar o redibujar figuras existentes.
   - Añadir nuevos diagramas, ilustraciones o esquemas.
 
+- **Nuevo contenido**
+  - Nuevas secciones en capítulos existentes.
+  - Nuevos capítulos.
+  - Apéndices con material complementario.
+
+  - 
 - **Infraestructura**
   - Mejoras en el proceso de compilación LaTeX.
   - Mejoras en el sitio web (Just the Docs).
@@ -129,8 +135,18 @@ Ejemplos:
 - `refactor/reorganizar-apendices`
 
 ---
+## 4. Checklist antes de enviar un PR
 
-## 4. Estructura del repositorio
+- [ ] La rama sigue la convención de nombres indicada.
+- [ ] Descripción clara del cambio y del motivo en el PR.
+- [ ] El libro desde `latex/src/` está compilado, se ha renombrado como IA4SE.pdf y se ha copiado a `assets/` (si aplica).
+- [ ] No se incluyen cambios no relacionados en el mismo PR.
+- [ ] Si aplica, actualizar figuras en `latex/figures/` y la bibliografía en `latex/bib/`.
+- [ ] En caso de cambios en scripts o configuración, incluir cómo probar localmente.
+
+
+---
+## 5. Estructura del repositorio
 
 La estructura puede evolucionar, pero en líneas generales:
 
@@ -157,7 +173,7 @@ IA4SEbook/
 
 ---
 
-## 5. Guía de estilo para el contenido LaTeX
+## 6. Guía de estilo para el contenido LaTeX
 
 Para facilitar la revisión y mantener coherencia:
 
@@ -198,7 +214,7 @@ Para facilitar la revisión y mantener coherencia:
 
 ---
 
-## 6. Contribuir al sitio web (Just the Docs)
+## 7. Contribuir al sitio web (Just the Docs)
 
 El sitio se genera con el tema Just the Docs, que usa Markdown. Puedes:
 
@@ -218,7 +234,7 @@ Si haces cambios en la web:
 
 ---
 
-##7. Compilación del libro
+##8. Compilación del libro
 
 Antes de enviar un PR con cambios en el contenido del libro, intenta comprobar que compila correctamente.
 
@@ -238,7 +254,7 @@ En el futuro, puede haber un flujo automatizado (GitHub Actions) que compile el 
 
 ---
 
-## 8. Issues, dudas y propuestas
+## 9. Issues, dudas y propuestas
 
 Si no sabes cómo abordar un cambio, o quieres proponer algo grande (por ejemplo, un capítulo nuevo), es buena idea:
 
@@ -252,7 +268,7 @@ Esto permite discutir la idea antes de invertir mucho tiempo en implementarla.
 
 ---
 
-## 9. Licencia y reconocimiento
+## 10. Licencia y reconocimiento
 
 
 Este proyecto utiliza un esquema de doble licencia:
@@ -291,7 +307,7 @@ Si crees que tu contribución entra en esta categoría, coméntalo en el PR o en
 
 ---
 
-## 10. Código de conducta
+## 11. Código de conducta
 
 Este proyecto se rige por el archivo `CODE_OF_CONDUCT.md`.  
 En resumen:
